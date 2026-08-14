@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f0e6">
+  <title>İrem & Taha — 04 Eylül 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="opening" id="opening">
+  <div class="opening-card">
+    <div class="opening-date">04 Eylül 2026</div>
+    <h1>İrem <i>&</i> Taha</h1>
+    <button id="openInvite" class="open-button">
+      <span class="ribbon left"></span>
+      Daveti aç
+      <span class="ribbon right"></span>
+    </button>
+  </div>
+</div>
+
+<main id="page" class="page is-hidden">
+
+  <section class="hero reveal">
+    <div class="eyebrow">BÜYÜLÜ MASALA BİR BAŞLANGIÇ</div>
+    <h2>İrem <span>&</span> Taha</h2>
+    <p class="hero-text">Hayatımızın en güzel sahnesinde<br>sizleri de aramızda görmek istiyoruz.</p>
+
+    <div class="main-photo">
+      <img src="https://i.ibb.co/HpMZJp0t/71061996-6-B94-44-B5-83-F4-2-E993-BDAE351.jpg" alt="İrem ve Taha">
+    </div>
+
+    <div class="facts">
+      <div><small>TARİH</small><strong>04 Eylül 2026</strong></div>
+      <div><small>SAAT</small><strong>19.00</strong></div>
+      <div><small>MEKÂN</small><strong>İnci Davet Evi</strong></div>
+    </div>
+
+    <div class="scroll-hint">Aşağı kaydır <span>↓</span></div>
+  </section>
+
+  <section class="story reveal">
+    <div class="story-photo">
+      <img src="https://i.ibb.co/HpMZJp0t/71061996-6-B94-44-B5-83-F4-2-E993-BDAE351.jpg" alt="İrem ve Taha">
+    </div>
+    <div class="story-copy">
+      <div class="eyebrow">BİZİM EN GÜZEL GÜNÜMÜZ</div>
+      <h2>Büyülü masala<br>bir başlangıç</h2>
+      <p>Bu güzel başlangıcı bizim için değerli olan insanlarla paylaşmak istiyoruz. Mutluluğumuza ortak olmanız dileğiyle...</p>
+    </div>
+  </section>
+
+  <section class="event reveal">
+    <div class="eyebrow">BİRLİKTE KUTLAYACAĞIMIZ GÜN</div>
+    <h2>Birlikte kutlayacağımız gün</h2>
+    <p class="event-copy">Bu güzel akşamda sevincimize ortak olmanızı ve bu özel anımızı bizimle paylaşmanızı çok isteriz.</p>
+
+    <div class="event-date">04 Eylül 2026 Cuma · 19.00</div>
+    <div class="gold-line"></div>
+    <h3>İnci Davet Evi</h3>
+    <p class="small-note">Tek tarih · Tek güzel an</p>
+
+    <div class="count-title">Davete kalan süre</div>
+    <div class="countdown">
+      <div><b id="days">000</b><span>gün</span></div>
+      <div><b id="hours">00</b><span>saat</span></div>
+      <div><b id="minutes">00</b><span>dakika</span></div>
+      <div><b id="seconds">00</b><span>saniye</span></div>
+    </div>
+
+    <div class="buttons">
+      <button id="calendarBtn">Takvime ekle</button>
+      <a href="https://maps.app.goo.gl/34BtJzWQyJQYUfL27?g_st=ic" target="_blank" rel="noopener">Yol tarifi</a>
+    </div>
+  </section>
+
+  <section class="map-section reveal">
+    <div class="eyebrow">YOL TARİFİ</div>
+    <h2>İnci Davet Evi</h2>
+    <p>04 Eylül 2026 · Cuma · 19.00</p>
+    <a class="map-card" href="https://maps.app.goo.gl/34BtJzWQyJQYUfL27?g_st=ic" target="_blank" rel="noopener">
+      <span>Google Maps'te aç</span><b>↗</b>
+    </a>
+  </section>
+
+  <section class="rsvp reveal">
+    <div class="eyebrow">LCV · LÜTFEN CEVAP VERİN</div>
+    <h2>Aramızda olacak mısınız?</h2>
+    <p class="rsvp-copy">04 Eylül'deki bu güzel akşamda<br>aranızda kaç kişi olacağınızı da belirtir misiniz?</p>
+
+    <form id="rsvpForm">
+      <label for="name">Adınız</label>
+      <input id="name" name="name" type="text" placeholder="Adınız ve soyadınız" required>
+
+      <label for="guestCount">Kişi sayısı</label>
+      <select id="guestCount" name="guestCount" required>
+        <option value="" selected disabled>Kaç kişi geleceksiniz?</option>
+        <option value="1">1 kişi</option>
+        <option value="2">2 kişi</option>
+        <option value="3">3 kişi</option>
+        <option value="4">4 kişi</option>
+        <option value="5">5 kişi</option>
+        <option value="6">6 kişi</option>
+        <option value="7">7 kişi</option>
+        <option value="8">8 kişi</option>
+        <option value="9">9 kişi</option>
+        <option value="10">10 kişi</option>
+      </select>
+
+      <label>Katılacak mısınız?</label>
+      <div class="choices">
+        <label><input type="radio" name="attendance" value="Katılacağım" required><span>Katılacağım</span></label>
+        <label><input type="radio" name="attendance" value="Katılamayacağım"><span>Katılamayacağım</span></label>
+      </div>
+
+      <button class="submit" type="submit">Yanıtı gönder</button>
+      <div id="formMessage" class="form-message">Yanıtınız e-posta olarak iletilecektir.</div>
+    </form>
+  </section>
+
+  <footer>
+    <div>İREM <span>&</span> TAHA</div>
+    <small>04 . 09 . 2026</small>
+    <p>Bu sayfa İrem & Taha için sevgiyle hazırlandı.</p>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
